@@ -1,0 +1,97 @@
+JS:-
+Question 1: var, let, and const
+Scope
+Hoisting
+Reassignment
+Redeclaration
+Question 2: Hoisting
+Question 3: closure
+Question 4:Promise
+Question 8: Deep Copy vs Shallow Copy
+Question 9: Debouncing vs Throttling
+Question 11:Prototype, Prototypal Inheritance & Prototype Chain
+Question 14:Currying, Memoization, and Polyfills
+Question 15:yield
+Question 14: Generators, Iterators, Symbols, WeakMap & WeakSet
+
+c#:-
+What is the difference between ref, out, and in parameters in C#?
+IEnumerable<T> and IQueryable<T> difference
+First() and FirstOrDefault() and Single() and SingleOrDefault()
+async / await
+Task, Task<T>, and void
+throw vs throw ex
+abstract class vs interface
+List<int>  vs IEnumerable<int> vs ICollection<int> vs IList<int>
+string vs StringBuilder
+What is the purpose of [ApiController]?
+What does [Route("api/[controller]")] become at runtime?
+What is the difference between:
+Controller
+ControllerBase
+Why do we usually inherit from ControllerBase in Web APIs?
+What does ToListAsync() do?
+What does AsEnumerable() do?
+What does AsQueryable() do?
+FindAsync() and FirstOrDefaultAsync()
+IActionResult vs ActionResult<T> vs async Task<IActionResult>
+app.Use() vs app.Run() vs app.Map()
+N+1 Query Problem
+delegates, events, and Action/Func related in C#? - IMP
+Eager vs Lazy loading vs explict
+record and class
+AddDbContext vs AddDbContextPool
+IReadOnlyList<T> vs List<T>
+Any() vs Count() vs All()
+
+Common default(T) values
+Type	Default Value
+int	0
+long	0
+bool	false
+decimal	0
+DateTime	01/01/0001
+string	null
+Class/Object	null
+
+deferred execution vs immediate execution
+
+deferred execution:
+Where()
+Select()
+OrderBy()
+Skip()
+Take()
+
+immediate execution:
+ToList()
+ToArray()
+Count()
+First()
+FirstOrDefault()
+Single()
+Any()
+
+Virtual vs Abstract vs Override
+Static Constructor vs Instance Constructor
+var and dynamic
+== and Equals() for reference types
+ref, out, and in
+const vs readonly
+Method Overloading vs Method Overriding
+static method be overridden?
+IDisposable and using
+Generics
+Generic Constraints
+Destructor vs Dispose()
+
+React:-
+What is the difference between state and props in React? 
+What are React Hooks? Name 3 commonly used hooks and explain what each one does.
+What is prop drilling and how do you avoid it? Name at least 2 ways.
+Explain the React component lifecycle. What are the main phases and which hooks replace class lifecycle
+What is the difference between useMemo and useCallback? When would you use each one? Also explain React.memo.
+What’s the difference between controlled and uncontrolled components in React? When would you use an uncontrolled component?
+Explain how useEffect cleanup works. Give a real example where forgetting cleanup causes a memory leak. Then explain the difference between useLayoutEffect vs useEffect
+What are Higher-Order Components (HOCs) and Render Props? How do they differ from Hooks? Give a real example where you’d still use an HOC or Render Props today.
+What is React Fiber and why was it introduced? How does it enable features like useTransition and Suspense?
